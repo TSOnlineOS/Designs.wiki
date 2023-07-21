@@ -25,3 +25,6 @@
 * 蓄力技能，无动作X回合后强力攻击
 * 使用对方技能栏技能
 * 召唤单位
+
+## 武将和技能
+* https://docs.google.com/spreadsheets/d/1ZotXnq-0cfjFebkDyit2hz0aW_w7FVd6RrDrpF2TaTg/edit?usp=sharing
